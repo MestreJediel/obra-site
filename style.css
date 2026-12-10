@@ -99,3 +99,11 @@ footer.site nav{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:.8rem}
 footer.site nav a{color:#fff;text-decoration:none;font-weight:700;padding:.36rem .8rem;border-radius:999px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35)}
 footer.site nav a:hover{background:rgba(255,255,255,.3);color:#fff}
 footer.site p{margin:0;max-width:46rem}
+/* Seletor de idiomas, mesmo padrão do jediel.com */
+.lang-switch{display:flex;flex-wrap:nowrap;gap:.18rem;align-items:center;margin:0 0 0 auto;font-weight:800;font-size:.72rem}
+.lang-switch a{color:#fff;text-decoration:none;padding:.2rem .42rem;white-space:nowrap;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);display:inline-flex;align-items:center;gap:.22rem;line-height:1.25}
+.lang-switch a:hover{background:rgba(255,255,255,.3);color:#fff}
+.lang-switch a[aria-current="true"]{background:#ffd166;color:#17324f;border-color:#ffd166}
+.lang-flag{font-size:.85rem;line-height:1}
+@media (max-width:760px){.lang-switch{gap:.1rem}.lang-switch a{padding:.2rem .2rem}.lang-code{display:none}.lang-flag{font-size:.72rem}}
+.manual-note{font-weight:700}
