@@ -74,6 +74,17 @@ button.go{grid-column:1/-1;background:linear-gradient(115deg,#e8590c,#f08c00);co
 .affiliate-products--compact .affiliate-card{border-top-width:.32rem;border-radius:16px;padding:.85rem .9rem}
 .affiliate-products--compact .affiliate-card h3{font-size:1rem}
 .affiliate-products--compact .affiliate-card p{font-size:.94rem;line-height:1.45}
+
+.affiliate-media{display:flex;align-items:center;justify-content:center;background:var(--result-bg);border-radius:12px;padding:.35rem;margin-bottom:.7rem}
+.affiliate-media svg{width:96px;height:68px;display:block}
+.affiliate-card p{margin-bottom:.8rem}
+.affiliate-button{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;margin-top:auto;padding:.55rem .9rem;border:2px solid var(--page);border-radius:999px;background:var(--result-bg);color:var(--accent-dark);font-weight:800;text-align:center;text-decoration:none}
+.affiliate-button:hover{text-decoration:underline}
+.manual-price{font-size:1.08rem;margin:.6rem 0}
+.manual-price s{opacity:.75}
+.manual-buy{display:inline-block;background:#ffd60a;color:#2f2300!important;border:2px solid #fff3b0;border-radius:999px;padding:.55rem 1.2rem;font-weight:900;text-decoration:none;box-shadow:0 5px 16px rgba(0,0,0,.25)}
+.manual-buy:hover{background:#ffe45c}
+.card .manual-buy{color:#2f2300!important}
 .manual{border-radius:var(--radius);padding:1.1rem;margin:1rem 0;background:linear-gradient(115deg,#7a2e0e,#e8590c);color:#fff;box-shadow:var(--shadow)}
 .manual a{color:var(--sun);font-weight:900}
 details{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:.8rem 1rem;margin:.5rem 0}
