@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de armadura de viga y pilar (estimación) | Obra Fácil</title>
+<meta name="description" content="Estima el peso del acero, las barras longitudinales y los estribos de una viga o pilar para un presupuesto inicial de material.">
+<link rel="canonical" href="https://obra.jediel.com/es/ferragem/">
+<link rel="alternate" hreflang="pt-BR" href="https://obra.jediel.com/ferragem/">
+<link rel="alternate" hreflang="en" href="https://obra.jediel.com/en/ferragem/">
+<link rel="alternate" hreflang="es" href="https://obra.jediel.com/es/ferragem/">
+<link rel="alternate" hreflang="fr" href="https://obra.jediel.com/fr/ferragem/">
+<link rel="alternate" hreflang="de" href="https://obra.jediel.com/de/ferragem/">
+<link rel="alternate" hreflang="it" href="https://obra.jediel.com/it/ferragem/">
+<link rel="alternate" hreflang="nl" href="https://obra.jediel.com/nl/ferragem/">
+<link rel="alternate" hreflang="pl" href="https://obra.jediel.com/pl/ferragem/">
+<link rel="alternate" hreflang="sv" href="https://obra.jediel.com/sv/ferragem/">
+<link rel="alternate" hreflang="x-default" href="https://obra.jediel.com/ferragem/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Obra Fácil">
+<meta property="og:title" content="Calculadora de armadura de viga y pilar (estimación)">
+<meta property="og:description" content="Estima el peso del acero, las barras longitudinales y los estribos de una viga o pilar para un presupuesto inicial de material.">
+<meta property="og:url" content="https://obra.jediel.com/es/ferragem/">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="/style.css">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#e8590c">
+</head>
+<body class="sub">
+<a class="skip-link" href="#conteudo">Saltar al contenido</a>
+<header class="site">
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand"><img class="mark" src="/icon.svg" alt="" aria-hidden="true" width="150" height="150"><span class="brand-name"><a href="/es/">Obra Fácil</a><span class="brand-sub">Obra y Reforma</span></span></div><nav class="lang-switch" aria-label="Language"><a href="/ferragem/" hreflang="pt-BR" lang="pt-BR"><span class="lang-flag" aria-hidden="true">🇧🇷</span><span class="lang-code">PT</span></a><a href="/en/ferragem/" hreflang="en" lang="en"><span class="lang-flag" aria-hidden="true">🇺🇸</span><span class="lang-code">EN</span></a><a href="/es/ferragem/" hreflang="es" lang="es" aria-current="true"><span class="lang-flag" aria-hidden="true">🇪🇸</span><span class="lang-code">ES</span></a><a href="/fr/ferragem/" hreflang="fr" lang="fr"><span class="lang-flag" aria-hidden="true">🇫🇷</span><span class="lang-code">FR</span></a><a href="/de/ferragem/" hreflang="de" lang="de"><span class="lang-flag" aria-hidden="true">🇩🇪</span><span class="lang-code">DE</span></a><a href="/it/ferragem/" hreflang="it" lang="it"><span class="lang-flag" aria-hidden="true">🇮🇹</span><span class="lang-code">IT</span></a><a href="/nl/ferragem/" hreflang="nl" lang="nl"><span class="lang-flag" aria-hidden="true">🇳🇱</span><span class="lang-code">NL</span></a><a href="/pl/ferragem/" hreflang="pl" lang="pl"><span class="lang-flag" aria-hidden="true">🇵🇱</span><span class="lang-code">PL</span></a><a href="/sv/ferragem/" hreflang="sv" lang="sv"><span class="lang-flag" aria-hidden="true">🇸🇪</span><span class="lang-code">SV</span></a></nav>
+    </div>
+    <div class="top-actions">
+      <p class="install-app-row install-app-row--top"><button type="button" class="install-app-button" data-install-app><img src="/icon.svg" alt="" width="30" height="30" aria-hidden="true">Descargar app</button><span class="install-app-note">Gratis · funciona sin conexión</span></p>
+    <nav class="site-nav" aria-label="Navegación principal"><div class="nav-home-row"><a class="nav-home" href="/es/"><span aria-hidden="true">⌂</span> Inicio</a></div></nav>
+    </div>
+  </div>
+</header>
+<main id="conteudo">
+  <div class="wrap">
+<h1>🔩 Calculadora de armadura de viga y pilar (estimación)</h1>
+<p>Estima el peso del acero, las barras longitudinales y los estribos de una viga o pilar para un presupuesto inicial de material.</p>
+<section class="card">
+<form class="calc" data-calc="ferragem">
+<label>Elemento<select name="tipo"><option value="viga" selected>Viga</option><option value="pilar">Pilar</option></select></label>
+<label>Longitud / altura (m)<input type="number" name="comp" value="4" step="0.1" min="0" inputmode="decimal"></label>
+<label>Ancho de la sección (cm)<input type="number" name="secao_b" value="15" step="1" min="0" inputmode="decimal"></label>
+<label>Altura de la sección (cm)<input type="number" name="secao_h" value="40" step="1" min="0" inputmode="decimal"></label>
+<label>Barras longitudinales (un)<input type="number" name="nbarras" value="4" step="1" min="0" inputmode="decimal"></label>
+<label>Diámetro longitudinal (mm)<select name="bitola"><option value="8">8 mm</option><option value="10">10 mm</option><option value="12.5" selected>12,5 mm</option><option value="16">16 mm</option><option value="20">20 mm</option></select></label>
+<label>Diámetro del estribo (mm)<select name="estribo"><option value="4.2">4,2 mm</option><option value="5" selected>5 mm</option><option value="6.3">6,3 mm</option></select></label>
+<label>Separación de los estribos (cm)<input type="number" name="espac" value="15" step="1" min="0" inputmode="decimal"></label>
+<button class="go" type="submit">Calcular</button>
+</form>
+<div class="result" aria-live="polite"></div>
+</section>
+<section class="affiliate-products affiliate-products--compact" aria-labelledby="produtos-relacionados">
+      <h2 id="produtos-relacionados">Productos relacionados</h2>
+      <p class="affiliate-disclosure">Enlaces de afiliado: puedo recibir una comisión por compras que califiquen, sin costo adicional para ti.</p>
+      <div class="affiliate-grid">
+<article class="affiliate-card">
+          <div class="affiliate-media" aria-hidden="true"><svg viewBox="0 0 120 90" focusable="false"><rect x="26" y="24" width="68" height="48" rx="8" fill="#495057"/><path d="M26 40 H94 M26 56 H94 M49 24 V72 M72 24 V72" stroke="#fff" stroke-width="5"/></svg></div>
+          <h3>Tenaza y dobladora de varillas</h3>
+          <p>Para cortar, doblar y atar la armadura de la estructura.</p>
+          <a class="affiliate-button" href="https://www.amazon.es/s?k=Tenaza+y+dobladora+de+varillas&amp;tag=jesielcom-20" rel="sponsored nofollow noopener" target="_blank">Ver opciones en Amazon <span aria-hidden="true">↗</span></a>
+        </article>
+</div>
+</section>
+<h2>Cómo funciona</h2>
+<p>El peso del acero usa la relación kg/m = diámetro² ÷ 162. Los estribos se estiman por el perímetro de la sección descontando el recubrimiento de 2,5 cm por lado, más los ganchos. Es una estimación de presupuesto: el dimensionamiento estructural es del ingeniero responsable.</p>
+<h2>Ejemplo</h2>
+<p>Viga de 4 m, sección 15 × 40 cm, 4 barras de 12,5 mm y estribos de 5 mm cada 15 cm: unos 19,6 kg de acero en total.</p>
+<section class="manual">
+<h2>📘 Manual de Campo de la Obra</h2>
+<p>Tablas de dosificación, consumo de materiales, medidas de escalera y tejado, formularios de presupuesto y listas de compra en PDF, muy práctico para consultas rápidas incluso en lugares sin conexión.</p>
+
+<p><a href="/es/manual-de-campo-obra/">Conocer y comprar el manual →</a></p>
+<p class="manual-note">El PDF está disponible por ahora solo en portugués.</p></section>
+
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿Este cálculo sustituye al proyecto estructural?</summary><p>No. Los diámetros, la cantidad de barras y la separación vienen del proyecto. Aquí es solo una estimación de compra y presupuesto.</p></details>
+<details><summary>¿Cómo se vende el acero?</summary><p>En barras de 12 m o por kilo, según la tienda. El resultado muestra el equivalente en barras de 12 m.</p></details>
+<details><summary>¿Hace falta margen?</summary><p>Sí, de 5% a 10% para cortes, dobleces y pérdidas de punta de barra.</p></details>
+<h2>Otras calculadoras</h2>
+<nav class="related"><a href="/es/concreto/">🧱 Hormigón</a>
+<a href="/es/tijolos-blocos/">🧱 Ladrillos y bloques</a>
+<a href="/es/piso-revestimento/">⬜ Suelo y revestimiento</a>
+<a href="/es/tinta/">🎨 Pintura</a>
+<a href="/es/telhado/">🏠 Tejado</a>
+<a href="/es/argamassa-rejunte/">🪣 Adhesivo y lechada</a>
+<a href="/es/escada/">🪜 Escalera</a>
+<a href="/es/caixa-dagua/">💧 Tanque de agua</a>
+<a href="/es/orcamento-reforma/">💰 Presupuesto de reforma</a></nav>
+  </div>
+</main>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de armadura de viga y pilar (estimación)", "url": "https://obra.jediel.com/es/ferragem/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "es", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}}</script>
+<footer class="site">
+  <div class="wrap">
+    <nav aria-label="Enlaces del sitio">
+      <a href="/es/">Inicio</a>
+      <a href="/es/manual-de-campo-obra/">Manual de Campo de la Obra</a>
+    </nav>
+    <p><strong>Obra Fácil</strong> — calculadoras gratuitas de obra y reforma. Los resultados son estimaciones para planificación y presupuesto; la estructura, la cimentación y las instalaciones requieren proyecto y un profesional responsable.</p>
+  </div>
+</footer>
+<script src="/app.js" defer></script>
+</body>
+</html>
