@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beam and column rebar calculator (estimate) | Obra Fácil</title>
+<meta name="description" content="Estimate the steel weight, longitudinal bars and stirrups of a beam or column for an initial material budget.">
+<link rel="canonical" href="https://obra.jediel.com/en/ferragem/">
+<link rel="alternate" hreflang="pt-BR" href="https://obra.jediel.com/ferragem/">
+<link rel="alternate" hreflang="en" href="https://obra.jediel.com/en/ferragem/">
+<link rel="alternate" hreflang="es" href="https://obra.jediel.com/es/ferragem/">
+<link rel="alternate" hreflang="fr" href="https://obra.jediel.com/fr/ferragem/">
+<link rel="alternate" hreflang="de" href="https://obra.jediel.com/de/ferragem/">
+<link rel="alternate" hreflang="it" href="https://obra.jediel.com/it/ferragem/">
+<link rel="alternate" hreflang="nl" href="https://obra.jediel.com/nl/ferragem/">
+<link rel="alternate" hreflang="pl" href="https://obra.jediel.com/pl/ferragem/">
+<link rel="alternate" hreflang="sv" href="https://obra.jediel.com/sv/ferragem/">
+<link rel="alternate" hreflang="x-default" href="https://obra.jediel.com/ferragem/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Obra Fácil">
+<meta property="og:title" content="Beam and column rebar calculator (estimate)">
+<meta property="og:description" content="Estimate the steel weight, longitudinal bars and stirrups of a beam or column for an initial material budget.">
+<meta property="og:url" content="https://obra.jediel.com/en/ferragem/">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="/style.css">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#e8590c">
+</head>
+<body class="sub">
+<a class="skip-link" href="#conteudo">Skip to content</a>
+<header class="site">
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand"><img class="mark" src="/icon.svg" alt="" aria-hidden="true" width="150" height="150"><span class="brand-name"><a href="/en/">Obra Fácil</a><span class="brand-sub">Construction and Renovation</span></span></div><nav class="lang-switch" aria-label="Language"><a href="/ferragem/" hreflang="pt-BR" lang="pt-BR"><span class="lang-flag" aria-hidden="true">🇧🇷</span><span class="lang-code">PT</span></a><a href="/en/ferragem/" hreflang="en" lang="en" aria-current="true"><span class="lang-flag" aria-hidden="true">🇺🇸</span><span class="lang-code">EN</span></a><a href="/es/ferragem/" hreflang="es" lang="es"><span class="lang-flag" aria-hidden="true">🇪🇸</span><span class="lang-code">ES</span></a><a href="/fr/ferragem/" hreflang="fr" lang="fr"><span class="lang-flag" aria-hidden="true">🇫🇷</span><span class="lang-code">FR</span></a><a href="/de/ferragem/" hreflang="de" lang="de"><span class="lang-flag" aria-hidden="true">🇩🇪</span><span class="lang-code">DE</span></a><a href="/it/ferragem/" hreflang="it" lang="it"><span class="lang-flag" aria-hidden="true">🇮🇹</span><span class="lang-code">IT</span></a><a href="/nl/ferragem/" hreflang="nl" lang="nl"><span class="lang-flag" aria-hidden="true">🇳🇱</span><span class="lang-code">NL</span></a><a href="/pl/ferragem/" hreflang="pl" lang="pl"><span class="lang-flag" aria-hidden="true">🇵🇱</span><span class="lang-code">PL</span></a><a href="/sv/ferragem/" hreflang="sv" lang="sv"><span class="lang-flag" aria-hidden="true">🇸🇪</span><span class="lang-code">SV</span></a></nav>
+    </div>
+    <div class="top-actions">
+      <p class="install-app-row install-app-row--top"><button type="button" class="install-app-button" data-install-app><img src="/icon.svg" alt="" width="30" height="30" aria-hidden="true">Download app</button><span class="install-app-note">Free · works offline</span></p>
+    <nav class="site-nav" aria-label="Main navigation"><div class="nav-home-row"><a class="nav-home" href="/en/"><span aria-hidden="true">⌂</span> Home</a></div></nav>
+    </div>
+  </div>
+</header>
+<main id="conteudo">
+  <div class="wrap">
+<h1>🔩 Beam and column rebar calculator (estimate)</h1>
+<p>Estimate the steel weight, longitudinal bars and stirrups of a beam or column for an initial material budget.</p>
+<section class="card">
+<form class="calc" data-calc="ferragem">
+<label>Element<select name="tipo"><option value="viga" selected>Beam</option><option value="pilar">Column</option></select></label>
+<label>Length / height (m)<input type="number" name="comp" value="4" step="0.1" min="0" inputmode="decimal"></label>
+<label>Section width (cm)<input type="number" name="secao_b" value="15" step="1" min="0" inputmode="decimal"></label>
+<label>Section height (cm)<input type="number" name="secao_h" value="40" step="1" min="0" inputmode="decimal"></label>
+<label>Longitudinal bars (units)<input type="number" name="nbarras" value="4" step="1" min="0" inputmode="decimal"></label>
+<label>Longitudinal bar diameter (mm)<select name="bitola"><option value="8">8 mm</option><option value="10">10 mm</option><option value="12.5" selected>12,5 mm</option><option value="16">16 mm</option><option value="20">20 mm</option></select></label>
+<label>Stirrup diameter (mm)<select name="estribo"><option value="4.2">4,2 mm</option><option value="5" selected>5 mm</option><option value="6.3">6,3 mm</option></select></label>
+<label>Stirrup spacing (cm)<input type="number" name="espac" value="15" step="1" min="0" inputmode="decimal"></label>
+<button class="go" type="submit">Calculate</button>
+</form>
+<div class="result" aria-live="polite"></div>
+</section>
+<section class="affiliate-products affiliate-products--compact" aria-labelledby="produtos-relacionados">
+      <h2 id="produtos-relacionados">Related products</h2>
+      <p class="affiliate-disclosure">Affiliate links: I may receive a commission on qualifying purchases, at no additional cost to you.</p>
+      <div class="affiliate-grid">
+<article class="affiliate-card">
+          <div class="affiliate-media" aria-hidden="true"><svg viewBox="0 0 120 90" focusable="false"><rect x="26" y="24" width="68" height="48" rx="8" fill="#495057"/><path d="M26 40 H94 M26 56 H94 M49 24 V72 M72 24 V72" stroke="#fff" stroke-width="5"/></svg></div>
+          <h3>Rebar pliers and rebar bender</h3>
+          <p>To cut, bend and tie the structure rebar.</p>
+          <a class="affiliate-button" href="https://www.amazon.com/s?k=Rebar+pliers+and+rebar+bender&amp;tag=jesielcom-20" rel="sponsored nofollow noopener" target="_blank">See options on Amazon <span aria-hidden="true">↗</span></a>
+        </article>
+</div>
+</section>
+<h2>How it works</h2>
+<p>Steel weight uses the relation kg/m = diameter² ÷ 162. Stirrups are estimated from the section perimeter minus 2,5 cm cover on each side, plus hooks. This is a budget estimate: structural design is the responsibility of the engineer in charge.</p>
+<h2>Example</h2>
+<p>Beam of 4 m, section 15 × 40 cm, 4 bars of 12,5 mm and stirrups of 5 mm every 15 cm: about 19,6 kg of steel in total.</p>
+<section class="manual">
+<h2>📘 Construction Field Manual</h2>
+<p>Mix ratio tables, material consumption, staircase and roof measurements, budget forms and shopping lists in PDF, very practical for quick reference even in offline places.</p>
+
+<p><a href="/en/manual-de-campo-obra/">Learn more and buy the manual →</a></p>
+<p class="manual-note">The PDF is currently available in Portuguese only.</p></section>
+
+<h2>Frequently asked questions</h2>
+<details><summary>Does this calculation replace the structural design?</summary><p>No. Bar diameters, number of bars and spacing come from the design. This is only a purchasing and budget estimate.</p></details>
+<details><summary>How is steel sold?</summary><p>In 12 m bars or by the kilo, depending on the store. The result shows the equivalent in 12 m bars.</p></details>
+<details><summary>Is a margin needed?</summary><p>Yes, 5% to 10% for cuts, bends and bar-end waste.</p></details>
+<h2>Other calculators</h2>
+<nav class="related"><a href="/en/concreto/">🧱 Concrete</a>
+<a href="/en/tijolos-blocos/">🧱 Bricks and blocks</a>
+<a href="/en/piso-revestimento/">⬜ Floor and wall tiles</a>
+<a href="/en/tinta/">🎨 Paint</a>
+<a href="/en/telhado/">🏠 Roof</a>
+<a href="/en/argamassa-rejunte/">🪣 Adhesive and grout</a>
+<a href="/en/escada/">🪜 Staircase</a>
+<a href="/en/caixa-dagua/">💧 Water tank</a>
+<a href="/en/orcamento-reforma/">💰 Renovation budget</a></nav>
+  </div>
+</main>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Beam and column rebar calculator (estimate)", "url": "https://obra.jediel.com/en/ferragem/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}}</script>
+<footer class="site">
+  <div class="wrap">
+    <nav aria-label="Site links">
+      <a href="/en/">Home</a>
+      <a href="/en/manual-de-campo-obra/">Construction Field Manual</a>
+    </nav>
+    <p><strong>Obra Fácil</strong> — free construction and renovation calculators. The results are estimates for planning and budgeting; structure, foundations and installations require a design and a qualified professional.</p>
+  </div>
+</footer>
+<script src="/app.js" defer></script>
+</body>
+</html>
